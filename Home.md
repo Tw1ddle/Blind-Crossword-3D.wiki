@@ -1,0 +1,1 @@
+Welcome to the Blind-Crossword-3D wiki!
