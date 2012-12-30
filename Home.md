@@ -1,9 +1,5 @@
 **Introduction**
-Blind Crossword 3D is a crossword puzzle game made to enable blind and partially sighted solvers to solve puzzles. The program is voiced using speech engines (SAPI on Windows), and is licensed under the GPLv3. Here are some screenshots of it in action:
-
-![Blind Crossword 3D screenshot0](http://2.bp.blogspot.com/-KkYQlFyJePU/UODMnPxR0HI/AAAAAAAAAHQ/9l_A0-RZvlI/s800/blindcrossword1.0capture0.jpg)
-
-![Blind Crossword 3D screenshot1](http://2.bp.blogspot.com/-szI8WC9qgIA/UODMo3PMohI/AAAAAAAAAHY/UKBi8ypLXa0/s800/blindcrossword1.0capture2.jpg)
+Blind Crossword 3D is a crossword puzzle game made to enable blind and partially sighted solvers to solve puzzles. The program is voiced using speech engines (SAPI on Windows), and is licensed under the GPLv3.
 
 **Documents and Specifications**
 "Documentation" //to be built
@@ -21,3 +17,11 @@ Download and install Microsoft SAPI 5.3 from
 
 
 **How to contribute to Blind Crossword 3D?**
+
+**Screenshots**
+
+ Here are some screenshots of it in action:
+
+![Blind Crossword 3D screenshot0](http://2.bp.blogspot.com/-KkYQlFyJePU/UODMnPxR0HI/AAAAAAAAAHQ/9l_A0-RZvlI/s800/blindcrossword1.0capture0.jpg)
+
+![Blind Crossword 3D screenshot1](http://2.bp.blogspot.com/-szI8WC9qgIA/UODMo3PMohI/AAAAAAAAAHY/UKBi8ypLXa0/s800/blindcrossword1.0capture2.jpg)
