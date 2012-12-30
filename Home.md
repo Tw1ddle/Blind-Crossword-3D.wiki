@@ -3,7 +3,7 @@ Blind Crossword 3D is a crossword puzzle game made to enable blind and partially
 
 ![Blind Crossword 3D screenshot0](http://2.bp.blogspot.com/-KkYQlFyJePU/UODMnPxR0HI/AAAAAAAAAHQ/9l_A0-RZvlI/s800/blindcrossword1.0capture0.jpg)
 
-[http://2.bp.blogspot.com/-szI8WC9qgIA/UODMo3PMohI/AAAAAAAAAHY/UKBi8ypLXa0/s800/blindcrossword1.0capture2.jpg](Blind Crossword 3D screenshot1)
+![Blind Crossword 3D screenshot1](http://2.bp.blogspot.com/-szI8WC9qgIA/UODMo3PMohI/AAAAAAAAAHY/UKBi8ypLXa0/s800/blindcrossword1.0capture2.jpg)
 
 **Documents and Specifications**
 "Documentation" //to be built
