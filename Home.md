@@ -24,9 +24,9 @@ It has been built with the MSVC compiler but has not been tried with GCC or othe
 
 * Get the Microsoft Windows SDK. In my case, the Windows 7 SDK includes sapi.h, the speech engine header file used for text to speech. On my system the header can be found here:
 
-* Pull the repo and run the included Qt Creator project file. It may be necessary to tweak paths depending on your setup.
-
 > C:\Program Files (x86)\Microsoft SDKs\Windows\v7.0A\Include
+
+* Pull the repo and run the included Qt Creator project file. It may be necessary to tweak paths depending on your setup, but otherwise it will just work.
 
 **Linux**
 
@@ -43,7 +43,7 @@ Todo
 
 ### How to contribute to Blind Crossword 3D?
 
-Pull requests, suggestions and other feedback is welcomed. Non-technical feedback emails can be sent via the program itself.
+Pull requests, suggestions and other feedback is welcomed. Non-technical feedback emails can be sent via the program itself. Create an issue on the issue tracker if you like. Thanks!
 
 ### Screenshots
 
