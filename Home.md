@@ -21,12 +21,17 @@ It has been built with the MSVC compiler but has not been tried with GCC or othe
 * Get the Qt 4.8.x libraries for VS 2010 from the [Qt Project homepage](http://qt-project.org/downloads#qt-lib).
 * Get Qt Creator found further down [the page](http://qt-project.org/downloads#qt-creator).
 
-
 * Get the Microsoft Windows SDK. In my case, the Windows 7 SDK includes sapi.h, the speech engine header file used for text to speech. On my system the header can be found here:
 
 > C:\Program Files (x86)\Microsoft SDKs\Windows\v7.0A\Include
 
-* Pull the repo and run the included Qt Creator project file. It may be necessary to tweak paths depending on your setup, but otherwise it will just work.
+* You also need atlcom.h and atlbase.h. Unfortunately these do not come with the Windows 7 SDK. To get it, you should download this:
+
+> Windows Driver Kit Version 7.1.0: http://www.microsoft.com/en-us/download/details.aspx?id=11800
+
+
+
+* Phew! Alright, now pull the repo and run the included Qt Creator project file. It may be necessary to tweak paths depending on your setup, but otherwise it will just work.
 
 **Linux**
 
