@@ -13,7 +13,7 @@ Blind Crossword 3D is a crossword puzzle game made to enable blind and partially
 This program is written in portable C++ except for the text to speech component - but this is abstracted from the implementation so that a text to speech engine with similar capabilities could be dropped in for OSX or Linux. 
 
 
-It has been built with the MSVC compiler but has not been tried with GCC or other compilers, yet. So, for now, here are just the build instructions for Windows.
+It has been built with the MSVC compiler but has not been tried with GCC or other compilers, yet. So, for now, here are just the build instructions for Windows using Qt Creator and MSVC.
 
 **Windows**
 
@@ -36,24 +36,19 @@ An alternative is to get the headers from this free download:
 > Windows Driver Kit Version 7.1.0: http://www.microsoft.com/en-us/download/details.aspx?id=11800
 
 
-* Phew! Alright, now pull the repo and run the included Qt Creator project file. It may be necessary to tweak settings under the Projects tab on the left pane. Possible issues will be remembering to set the compiler to MSVC, and adding the paths for the headers mentioned above to the build environment.
+* Phew! Alright, now pull the repo and run the included Qt Creator project file. It may be necessary to tweak the settings under the Projects tab on the left pane in the IDE. Possible issues will be remembering to set the compiler to MSVC, and adding the paths for the headers mentioned above to the build environment.
 
-**Linux**
+**Linux** Todo
 
-
-Todo
-
-**OSX**
-
-
-Todo
+**OSX** Todo
 
 ***
-
 
 ### How to contribute to Blind Crossword 3D?
 
 Pull requests, suggestions and feedback are all welcomed. Non-technical feedback emails can be sent via the program itself. Create an issue on the issue tracker if you like. Thanks!
+
+***
 
 ### Screenshots
 
