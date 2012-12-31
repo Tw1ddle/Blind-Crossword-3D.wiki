@@ -4,12 +4,13 @@ Blind Crossword 3D is a crossword puzzle game made to enable blind and partially
 
 ### Binaries
 
-Github no longer provides a convenient place to put files. For now, binaries will be placed elsewhere. They will also be available on the http://www.calendarpuzzles.co.uk/ website.
+Github no longer provides a convenient place to put files. For now, binaries will be placed elsewhere in the near future, maybe on Dropbox. They will also be available on the http://www.calendarpuzzles.co.uk/ website.
 
 ### Documents and Specifications
 
 
 "Documentation" //to be built
+"Explanation and example of file format" //todo
 
 ### Build Instructions
 
