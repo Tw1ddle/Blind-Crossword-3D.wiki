@@ -21,17 +21,21 @@ It has been built with the MSVC compiler but has not been tried with GCC or othe
 * Get the Qt 4.8.x libraries for VS 2010 from the [Qt Project homepage](http://qt-project.org/downloads#qt-lib).
 * Get Qt Creator found further down [the page](http://qt-project.org/downloads#qt-creator).
 
-* Get the Microsoft Windows SDK. In my case, the Windows 7 SDK includes sapi.h, the speech engine header file used for text to speech. On my system the header can be found here:
+* Get the MSVC compiler. It ships with Visual Studio. Non-
+* Get sapi.h, the speech engine header file used for text to speech. This comes with the Microsoft Windows 7 SDK. On my system the header can be found here:
 
 > C:\Program Files (x86)\Microsoft SDKs\Windows\v7.0A\Include
 
-* You also need atlcom.h and atlbase.h. Unfortunately these do not come with the Windows 7 SDK. To get it, you should download this:
+* You also need atlcom.h and atlbase.h. Unfortunately these do not come with the Windows 7 SDK. However, if you have a non-Express version of Visual Studio (also remember, trial downloads are free), these headers may be included. On my system with VS2010 Ultimate, the include files are located at:
+
+> C:\Program Files (x86)\Microsoft Visual Studio 10.0\VC\atlmfc\include
+
+An alternative is to get the headers from this free download:
 
 > Windows Driver Kit Version 7.1.0: http://www.microsoft.com/en-us/download/details.aspx?id=11800
 
 
-
-* Phew! Alright, now pull the repo and run the included Qt Creator project file. It may be necessary to tweak paths depending on your setup, but otherwise it will just work.
+* Phew! Alright, now pull the repo and run the included Qt Creator project file. It may be necessary to tweak settings under the Projects tab on the left pane. Possible issues will be remembering to set the compiler to MSVC, and adding the paths for the headers mentioned above to the build environment.
 
 **Linux**
 
