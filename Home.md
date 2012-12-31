@@ -22,6 +22,14 @@ Download and install the Qt 4.8.x libraries for VS 2010 from the [Qt Project hom
 Download and install Qt Creator from further down [the page](http://qt-project.org/downloads#qt-creator).
 Download and install Microsoft SAPI 5.3 from 
 
+**Linux**
+Todo
+
+**OSX**
+Todo
+
+***
+
 
 ### How to contribute to Blind Crossword 3D?
 
