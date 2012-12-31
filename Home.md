@@ -21,7 +21,8 @@ It has been built with the MSVC compiler but has not been tried with GCC or othe
 * Get the Qt 4.8.x libraries for VS 2010 from the [Qt Project homepage](http://qt-project.org/downloads#qt-lib).
 * Get Qt Creator found further down [the page](http://qt-project.org/downloads#qt-creator).
 
-* Get the MSVC compiler. It ships with Visual Studio. Non-
+* Get the MSVC compiler. It ships with Visual Studio. Note that the Professional and Ultimate 2010 versions also include the required atlcom.h and atlbase.h headers mentioned below.
+
 * Get sapi.h, the speech engine header file used for text to speech. This comes with the Microsoft Windows 7 SDK. On my system the header can be found here:
 
 > C:\Program Files (x86)\Microsoft SDKs\Windows\v7.0A\Include
