@@ -6,6 +6,15 @@ Blind Crossword 3D is a crossword puzzle game made to enable blind and partially
 
 Github no longer provides a convenient place to put files. For now, binaries will be placed elsewhere in the near future, maybe on Dropbox. They will also be available on the http://www.calendarpuzzles.co.uk/ website.
 
+### How to contribute to Blind Crossword 3D?
+
+Pull requests, suggestions and feedback are all welcomed. The issue tracker is likely to contain plenty of stuff that needs doing and help would be hugely appreciated and encouraged.
+
+
+Non-technical feedback emails can be sent via the program itself. Or, you can always create an issue on the issue tracker if you like. Thanks!
+
+***
+
 ### Documents and Specifications
 
 
@@ -49,15 +58,7 @@ An alternative is to get the headers from this free download:
 
 ***
 
-### How to contribute to Blind Crossword 3D?
-
-Pull requests, suggestions and feedback are all welcomed. Non-technical feedback emails can be sent via the program itself. Create an issue on the issue tracker if you like. Thanks!
-
-***
-
 ### Screenshots
-
-
 
  Here are some screenshots of the program in action:
 
