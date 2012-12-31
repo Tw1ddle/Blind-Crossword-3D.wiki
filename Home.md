@@ -2,6 +2,10 @@
 
 Blind Crossword 3D is a crossword puzzle game made to enable blind and partially sighted solvers to solve puzzles. The program is voiced using speech engines (SAPI on Windows), and is licensed under the GPLv3.
 
+### Binaries
+
+Github no longer provides a convenient place to put files. For now, binaries will be placed elsewhere. They will also be available on the http://www.calendarpuzzles.co.uk/ website.
+
 ### Documents and Specifications
 
 
