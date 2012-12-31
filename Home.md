@@ -1,13 +1,13 @@
-**Introduction**
+### Introduction
 
 Blind Crossword 3D is a crossword puzzle game made to enable blind and partially sighted solvers to solve puzzles. The program is voiced using speech engines (SAPI on Windows), and is licensed under the GPLv3.
 
-**Documents and Specifications**
+### Documents and Specifications
 
 
 "Documentation" //to be built
 
-**Build Instructions**
+### Build Instructions
 
 
 This program is written in portable C++ except for the text to speech component - but this is abstracted from the implementation so that a text to speech engine with similar capabilities could be dropped in for OSX or Linux. 
@@ -23,11 +23,11 @@ Download and install Qt Creator from further down [the page](http://qt-project.o
 Download and install Microsoft SAPI 5.3 from 
 
 
-**How to contribute to Blind Crossword 3D?**
+### How to contribute to Blind Crossword 3D?
 
 
 
-**Screenshots**
+### Screenshots
 
 
 
