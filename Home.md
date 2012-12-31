@@ -23,9 +23,13 @@ Download and install Qt Creator from further down [the page](http://qt-project.o
 Download and install Microsoft SAPI 5.3 from 
 
 **Linux**
+
+
 Todo
 
 **OSX**
+
+
 Todo
 
 ***
