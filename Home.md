@@ -18,8 +18,8 @@ It has been built with the MSVC compiler but has not been tried with GCC or othe
 **Windows**
 
 
-* Get the Qt 4.8.x libraries for VS 2010 from the [Qt Project homepage](http://qt-project.org/downloads#qt-lib).
-* Get Qt Creator found further down [the page](http://qt-project.org/downloads#qt-creator).
+* Get the Qt **4.8.x** libraries for **VS 2010** from the [Qt Project homepage](http://qt-project.org/downloads#qt-lib).
+* Get Qt Creator, found further down [the page](http://qt-project.org/downloads#qt-creator).
 
 * Get the MSVC compiler. It ships with Visual Studio. Note that the Professional and Ultimate 2010 versions also include the required atlcom.h and atlbase.h headers mentioned below.
 
@@ -53,7 +53,7 @@ Todo
 
 ### How to contribute to Blind Crossword 3D?
 
-Pull requests, suggestions and other feedback is welcomed. Non-technical feedback emails can be sent via the program itself. Create an issue on the issue tracker if you like. Thanks!
+Pull requests, suggestions and feedback are all welcomed. Non-technical feedback emails can be sent via the program itself. Create an issue on the issue tracker if you like. Thanks!
 
 ### Screenshots
 
