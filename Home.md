@@ -33,7 +33,7 @@ It has been built with the MSVC compiler but has not been tried with GCC or othe
 **Windows**
 
 
-* Get the Qt **4.8.x** libraries for **VS 2010** from the [Qt Project homepage](http://qt-project.org/downloads#qt-lib).
+* Get the Qt **5.0.x** libraries for **VS 2010** from the [Qt Project homepage](http://qt-project.org/downloads#qt-lib).
 * Get Qt Creator, found further down [the page](http://qt-project.org/downloads#qt-creator).
 
 * Get the MSVC compiler. It ships with Visual Studio. Note that the Professional and Ultimate 2010 versions also include the required atlcom.h and atlbase.h headers mentioned below.
@@ -55,7 +55,7 @@ An alternative is to get the headers from this free download:
 
 **OSX**
 
-* Get the Qt **5.*.*** libraries for Mac from the [Qt Project homepage](http://qt-project.org/downloads#qt-lib).
+* Get the Qt **5.0.x** libraries for Mac from the [Qt Project homepage](http://qt-project.org/downloads#qt-lib).
 
 * Get Qt Creator, found further down [the page](http://qt-project.org/downloads#qt-creator).
 
