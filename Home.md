@@ -55,7 +55,7 @@ An alternative is to get the headers from this free download:
 
 **OSX**
 
-* Get the Qt **5.*.*** libraries for OSX from the [Qt Project homepage](http://qt-project.org/downloads#qt-lib).
+* Get the Qt **5.*.*** libraries for Mac from the [Qt Project homepage](http://qt-project.org/downloads#qt-lib).
 
 * Get Qt Creator, found further down [the page](http://qt-project.org/downloads#qt-creator).
 
