@@ -53,9 +53,15 @@ An alternative is to get the headers from this free download:
 
 * Phew! Alright, now pull the repo and run the included Qt Creator project file. It may be necessary to tweak the settings under the Projects tab on the left pane in the IDE. Possible issues will be remembering to set the compiler to MSVC, and adding the paths for the headers mentioned above to the build environment.
 
-**Linux** Todo
+**OSX**
 
-**OSX** Todo
+* Get the Qt **5.*.*** libraries for OSX from the [Qt Project homepage](http://qt-project.org/downloads#qt-lib).
+
+* Get Qt Creator, found further down [the page](http://qt-project.org/downloads#qt-creator).
+
+* Now pull the repo and run the included Qt Creator project file. It may be necessary to tweak the settings under the Projects tab or in the makefile to match your version of OSX. The program has been tested working under Mountain Lion (10.8.2).
+
+**Linux** Todo
 
 ***
 
