@@ -26,9 +26,7 @@ The .xwc3d format is a simple human-readable format for 3D crosswords. A spec is
 
 ### Build Instructions
 
-This program is written in portable C++ except for the text to speech component.
-
-It has been built with the MSVC compiler but has not been tried with GCC or other compilers, yet. So, for now, here are just the build instructions for Windows using Qt Creator and MSVC.
+This program is written in portable C++ except for the text to speech component. The Windows build is a bit awkward currently, I am looking to remove the ATL dependency.
 
 **Windows**
 
