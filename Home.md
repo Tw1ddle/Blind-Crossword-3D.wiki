@@ -1,6 +1,6 @@
 ### Introduction
 
-Blind Crossword 3D is a crossword puzzle game made to enable blind and partially sighted solvers to solve puzzles. The program is voiced using speech engines (SAPI on Windows), and is licensed under the GPLv3.
+Blind Crossword 3D is a crossword puzzle game made to enable blind and partially sighted solvers to solve puzzles. The program is voiced using speech engines (SAPI on Windows, NSSpeechSynthesizer OSX), and is licensed under the GPLv3.
 
 ### How to contribute to Blind Crossword 3D?
 
@@ -26,7 +26,7 @@ The .xwc3d format is a simple human-readable format for 3D crosswords. A spec is
 
 ### Build Instructions
 
-This program is written in portable C++ except for the text to speech component. The Windows build is a bit awkward currently, I am looking to remove the ATL dependency.
+This program is written in portable C++ except for the text to speech component. The Windows build is a bit awkward currently, I am looking to remove the Active Template Library (ATL) dependency, as this is what usually necessitates a lot of extra downloads.
 
 **Windows**
 
@@ -70,3 +70,5 @@ An alternative is to get the headers from this free download:
 ![Blind Crossword 3D screenshot0](http://2.bp.blogspot.com/-KkYQlFyJePU/UODMnPxR0HI/AAAAAAAAAHQ/9l_A0-RZvlI/s1200/blindcrossword1.0capture0.jpg)
 
 ![Blind Crossword 3D screenshot1](http://2.bp.blogspot.com/-szI8WC9qgIA/UODMo3PMohI/AAAAAAAAAHY/UKBi8ypLXa0/s1200/blindcrossword1.0capture2.jpg)
+
+![Blind Crossword 3D screenshot2](http://1.bp.blogspot.com/-k5t70cwqljo/UQBjkIBm93I/AAAAAAAAAIQ/NBNgGuwfFqc/s1600/mac-blindcrossword3d-1.0.jpg)
