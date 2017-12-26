@@ -7,7 +7,7 @@ Blind Crossword 3D is a crossword puzzle game made to enable blind and partially
 Pull requests, suggestions and feedback are all welcomed. The issue tracker is likely to contain plenty of stuff that needs doing and help would be hugely appreciated and encouraged.
 
 
-Non-technical feedback emails can be sent via the program itself. Or, you can always create an issue on the issue tracker if you like. Thanks!
+Feedback emails can be sent to Eric Westbrook via the program itself. Or you can open a technical issue on the GitHub issue tracker if you prefer. Thanks!
 
 ***
 
